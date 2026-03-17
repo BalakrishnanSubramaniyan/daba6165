@@ -1,0 +1,6 @@
+# System dependencies for Streamlit Community Cloud
+libsm6
+libxext6
+libxrender-dev
+libgomp1
+libglib2.0-0
